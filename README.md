@@ -8,10 +8,31 @@ document, supported by code, data, and an independent validation run.
 
 | Folder | What is inside |
 |---|---|
+| `00_Alpha_Code/` | **The α code requested for publication** (α = 0.10, Eq. 3), standalone and reproducible |
 | `01_Original_Paper/` | The original manuscript, unchanged |
 | `02_Separate_Response/` | **Separate answers to the reviewer comments** (no manuscript changes) |
 | `03_Code_and_Data/` | Current code, prompts, 60 generated emails, raw audit log, metrics |
 | `04_Evidence/` | Regeneration report, results summary, reviewer addendum |
+
+## Alpha code (the specific request)
+
+The requested α code is in `00_Alpha_Code/`:
+
+- `alpha_ema.py` — standalone, runnable implementation of Eq. (3) with α = 0.10
+- `alpha_code_snippet.txt` — copy-paste snippet for the publication
+- `Alpha_Code_Explanation.docx` — one-page explanation with the equation and code
+- `README_ALPHA.md` — value, equation, and exact production-code locations
+
+The production lines are:
+
+```python
+ema_alpha: float = 0.10
+```
+
+```python
+alpha = self.settings.ema_alpha
+updated_vector = (baseline["vector"] * (1 - alpha)) + (current_vector * alpha)
+```
 
 ## What the separate response contains
 

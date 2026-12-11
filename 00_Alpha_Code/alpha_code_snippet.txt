@@ -1,0 +1,20 @@
+# Alpha (α) in Eq. (3): ē_base,t = α · e_t + (1 − α) · ē_base,t−1
+# Published value: α = 0.10
+# Python 3, NumPy
+
+import numpy as np
+
+ALPHA = 0.10
+
+def update_baseline(baseline, new_embedding, alpha=ALPHA):
+    """Return α·e_t + (1−α)·ē_base,t−1."""
+    baseline = np.asarray(baseline, dtype=np.float64)
+    new_embedding = np.asarray(new_embedding, dtype=np.float64)
+    return alpha * new_embedding + (1.0 - alpha) * baseline
+
+# Production code (modules/email_security/engine/core/settings.py):
+# ema_alpha: float = 0.10
+#
+# Production update (psycho_linguistic_profiler.py):
+# alpha = self.settings.ema_alpha
+# updated_vector = (baseline["vector"] * (1 - alpha)) + (current_vector * alpha)
