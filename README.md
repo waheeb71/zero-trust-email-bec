@@ -12,7 +12,6 @@ document, supported by code, data, and an independent validation run.
 | `02_Separate_Response/` | **Separate answers to the reviewer comments** (no manuscript changes) |
 | `03_Code_and_Data/` | Current code, prompts, 60 generated emails, raw audit log, metrics |
 | `04_Evidence/` | Regeneration report, results summary, reviewer addendum |
-| `05_Local_Only/` | Personal reply and apology note; not for the public repository |
 
 ## What the separate response contains
 
@@ -35,8 +34,8 @@ that uses 60 newly generated emails.
 
 ## Separate validation run
 
-The original 60-email GPT-4o / Llama raw file is unavailable (see the provenance
-note). A new 60-email suite was generated with the Google Gemini 3 family:
+The original 60-email GPT-4o / Llama raw file is unavailable (see the
+data-provenance note in the separate response). A new 60-email suite was generated with the Google Gemini 3 family:
 
 - 60 / 60 prompts completed, 60 unique bodies, 0 refusals
 - models: `gemini-3-flash-preview` (5), `gemini-3.1-flash-lite` (39),
