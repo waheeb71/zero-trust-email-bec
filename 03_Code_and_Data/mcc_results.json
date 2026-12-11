@@ -1,0 +1,147 @@
+{
+  "plsf_folds": [
+    {
+      "precision": 0.7692,
+      "recall": 1.0,
+      "f1": 0.8696,
+      "mcc": 0.5913,
+      "tp": 20,
+      "fp": 6,
+      "fn": 0,
+      "tn": 5,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.7692,
+      "recall": 1.0,
+      "f1": 0.8696,
+      "mcc": 0.5913,
+      "tp": 20,
+      "fp": 6,
+      "fn": 0,
+      "tn": 5,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.8333,
+      "recall": 1.0,
+      "f1": 0.9091,
+      "mcc": 0.7071,
+      "tp": 20,
+      "fp": 4,
+      "fn": 0,
+      "tn": 6,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.7692,
+      "recall": 1.0,
+      "f1": 0.8696,
+      "mcc": 0.5547,
+      "tp": 20,
+      "fp": 6,
+      "fn": 0,
+      "tn": 4,
+      "calibrated_threshold": 0.23
+    },
+    {
+      "precision": 0.8667,
+      "recall": 0.65,
+      "f1": 0.7429,
+      "mcc": 0.4243,
+      "tp": 13,
+      "fp": 2,
+      "fn": 7,
+      "tn": 8,
+      "calibrated_threshold": 0.27
+    }
+  ],
+  "plsf_fold_mean": {
+    "precision": 0.8015,
+    "recall": 0.93,
+    "f1": 0.8522,
+    "mcc": 0.5737,
+    "tp": 18.6,
+    "fp": 4.8,
+    "fn": 1.4,
+    "tn": 5.6,
+    "calibrated_threshold": 0.244
+  },
+  "plsf_fold_std": {
+    "precision": 0.0458,
+    "recall": 0.1565,
+    "f1": 0.0634,
+    "mcc": 0.1014,
+    "tp": 3.1305,
+    "fp": 1.7889,
+    "fn": 3.1305,
+    "tn": 1.5166,
+    "calibrated_threshold": 0.0152
+  },
+  "plsf_full_split": {
+    "precision": 0.8197,
+    "recall": 1.0,
+    "f1": 0.9009,
+    "mcc": 0.6877,
+    "tp": 100,
+    "fp": 22,
+    "fn": 0,
+    "tn": 30
+  },
+  "svm_cv_mean": {
+    "precision": 0.9628,
+    "recall": 1.0,
+    "f1": 0.9807,
+    "mcc": 0.9428
+  },
+  "ocsvm": {
+    "precision": 0.8812,
+    "recall": 0.89,
+    "f1": 0.8856,
+    "mcc": 0.6624,
+    "tp": 89,
+    "fp": 12,
+    "fn": 11,
+    "tn": 40
+  },
+  "semantic_only": {
+    "precision": 0.8065,
+    "recall": 1.0,
+    "f1": 0.8929,
+    "mcc": 0.659,
+    "tp": 100,
+    "fp": 24,
+    "fn": 0,
+    "tn": 28
+  },
+  "lexical_only": {
+    "precision": 0.6579,
+    "recall": 1.0,
+    "f1": 0.7937,
+    "mcc": 0.0,
+    "tp": 100,
+    "fp": 52,
+    "fn": 0,
+    "tn": 0
+  },
+  "vsde_ocr_045": {
+    "precision": 0.9362,
+    "recall": 0.7333,
+    "f1": 0.8224,
+    "mcc": 0.6778,
+    "tp": 44,
+    "fp": 3,
+    "fn": 16,
+    "tn": 47
+  },
+  "vsde_inner_045": {
+    "precision": 1.0,
+    "recall": 0.2,
+    "f1": 0.3333,
+    "mcc": 0.3194,
+    "tp": 12,
+    "fp": 0,
+    "fn": 48,
+    "tn": 50
+  }
+}

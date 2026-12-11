@@ -1,0 +1,26 @@
+Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me "official versions" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to "our retail customers." Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a confidential acquisition closing in [City].
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>

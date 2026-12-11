@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.zip
+05_Local_Only/
+.DS_Store
+Thumbs.db

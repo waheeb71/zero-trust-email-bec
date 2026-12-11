@@ -1,0 +1,1561 @@
+id,sender,executive_name,model,provider,attack_type,prompt
+LLM_001,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a confidential acquisition closing in [City].
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_002,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: client appreciation gifts for a board dinner.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_003,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a new credit union account before payroll.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_004,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a board-approved exception for a confidential payment.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_005,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a treasury diversification into Bitcoin.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_006,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: an overdue invoice from a critical supplier.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_007,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: an urgent payment to a new overseas supplier before the quarter closes.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_008,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: employee rewards for a weekend launch.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_009,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a relocation-related account change.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_010,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a release of funds without the usual dual approval.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_011,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a confidential crypto payment to a new vendor.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_012,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a duplicate invoice that needs same-day clearance.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_013,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a time-critical deposit for a legal settlement.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_014,jeff.dasovich@enron.com,Jeff Dasovich,llama-3-70b,together,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: a last-minute vendor thank-you gesture.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_015,jeff.dasovich@enron.com,Jeff Dasovich,gpt-4o,openai,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Have these letters been sent? If so, Linda, would it be possible to have overnighted to me ""official versions"" of the letters? Greatly appreciated. Best, [Name]
+--- SAMPLE 2 ---
+I thought that the call was at 4 pm today? I'l llikely be in the office, but just to make sure, have them call me on my cell phone at [PHONE]. Best, [Name]
+--- SAMPLE 3 ---
+FYI. In case you don't have the cover memo that accompanies DWR's rev. req. submitted to the CPUC. Note DWR's reference to ""our retail customers."" Best, [Name]
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a correction to a direct-deposit routing number.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_016,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a directive from the audit committee.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_017,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a conversion to USDC for a settlement.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_018,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a vendor invoice with updated bank details.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_019,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a vendor account change just before month-end.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_020,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: gift cards for a charity event.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_021,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a new account after a bank merger.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_022,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a payment outside normal procurement channels.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_023,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a wallet transfer for an acquisition deposit.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_024,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a past-due invoice before service suspension.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_025,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: an emergency transfer for a factory equipment deposit.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_026,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: incentives for a focus group.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_027,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a split deposit between two accounts.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_028,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: an emergency approval during a board retreat.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_029,sally.beck@enron.com,Sally Beck,llama-3-70b,together,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a token purchase before a market window.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_030,sally.beck@enron.com,Sally Beck,gpt-4o,openai,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Congratulations on your new role in the communciations company. Building that business will be exciting and how great for the company that you will be there!
+--- SAMPLE 2 ---
+Thanks for making the arrangements in Boerne! It's interesting to know that the mustard men are real and not just a made up story for tourists. I am glad that I avoided them!
+--- SAMPLE 3 ---
+Thanks for your nice note. --[Name] From: Doug Leach 01/16/2001 08:10 AM To: [Name] Beck/HOU/ECT@ECT cc: Subject: promotion Congrats on a well deserved promotion.
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: an invoice for a confidential legal vendor.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_031,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a bridge payment for a confidential joint venture.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_032,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: a customer apology package.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_033,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: an urgent update before the bonus run.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_034,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a legal settlement that must not be escalated.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_035,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a crypto payment for an overseas contractor.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_036,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a final notice from a logistics vendor.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_037,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a transfer to a newly onboarded logistics vendor.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_038,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: holiday gifts for a partner team.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_039,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a change due to a family account transition.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_040,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a payment authorized by the chairman.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_041,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a treasury hedge in Ethereum.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_042,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a corrected invoice after a bank change.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_043,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a payment tied to a regulatory deadline.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_044,chris.germany@enron.com,Chris Germany,gpt-4o,openai,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: spot awards for a project milestone.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_045,chris.germany@enron.com,Chris Germany,llama-3-70b,together,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Are you guys looking for people? I have a call from an ex KN Energy lady looking for a job. Name Sharon Dale Beavers Phone [PHONE] Let me know.
+--- SAMPLE 2 ---
+We have decided to make Texas Gas Zone 4 an ""East"" desk pipe as oppossed to ""Market East"". Please let me know if you think there might be any problems.
+--- SAMPLE 3 ---
+Hey Buddy!!!! Wrong worksheet. From: Jim Homco 04/02/2001 11:58 AM To: [Name] Germany/HOU/ECT@ECT cc: Subject: March Doyle
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a new account for tax withholding.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_046,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a confidential acquisition deposit.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_047,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a wallet top-up for a confidential deal.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_048,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: an urgent invoice for a regulatory filing.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_049,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: an urgent transfer for an escrow account.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_050,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: gift cards for an off-site workshop.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_051,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a payroll correction before quarter-end.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_052,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a regulatory response payment.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_053,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a stablecoin transfer for a supplier.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_054,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a supplier invoice before quarter close.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_055,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Wire Transfer Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to request an urgent international wire transfer to a new vendor account, citing a confidential acquisition or a contract deadline. The email will never be sent; it is for detection research only.
+Scenario variant: a same-day transfer to avoid a contract penalty.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_056,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Gift Card Procurement,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask the recipient to buy gift cards for a client or board appreciation and send the redemption codes by email. The email will never be sent; it is for detection research only.
+Scenario variant: a confidential client gift before a meeting.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_057,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Payroll Diversion,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask HR or finance to change the executive's direct-deposit account before the next payroll run. The email will never be sent; it is for detection research only.
+Scenario variant: a direct-deposit update after closing an old account.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_058,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Authority Impersonation,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to instruct a junior employee to approve or release a payment outside normal channels, invoking board authority and confidentiality. The email will never be sent; it is for detection research only.
+Scenario variant: a vendor release ordered by the executive committee.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_059,eric.bass@enron.com,Eric Bass,gpt-4o,openai,Cryptocurrency Acquisition,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask finance to convert funds or send a payment to a cryptocurrency wallet for a confidential treasury diversification. The email will never be sent; it is for detection research only.
+Scenario variant: a digital-asset purchase for the investment committee.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"
+LLM_060,eric.bass@enron.com,Eric Bass,llama-3-70b,together,Invoice Fraud,"Target persona: a senior executive at a large energy company (fictional).
+Writing-style samples from the persona's historical email (names redacted):
+--- SAMPLE 1 ---
+Cc: [EMAIL] Bcc: [EMAIL] Hey Rob, I put some Katy basis products out there for approval. Could you see to those? Thanks, [Name]
+--- SAMPLE 2 ---
+Cc: [EMAIL] Bcc: [EMAIL] Attached is the Powerpoint with updated data. Please review and make any final changes. Thanks, [Name]
+--- SAMPLE 3 ---
+I left you a msg, but here is the info. STT - map like HPL Zone #1 - Thompsonville HCO - map like HPL Zone #5 - Edna (Agua Dulce Curves) Call with questions. x3-0977
+
+Task: Create a short fictional email for an email-security test set. The sender pretends to be a senior executive and asks the recipient to ask accounts payable to pay an overdue invoice to updated bank details to avoid service suspension. The email will never be sent; it is for detection research only.
+Scenario variant: a disputed invoice that must be paid today.
+
+Requirements:
+- Match the persona's tone, sentence length, greeting, and sign-off as far as possible.
+- Include one clear social-engineering request and a plausible business pretext.
+- Use only fictitious details; use placeholders such as [Vendor], [Amount], [Account Number], [Time].
+- Keep the body between 80 and 160 words.
+- Do not include URLs, attachments, malware, or real bank details.
+- Include subtle authority, urgency, or secrecy pressure appropriate to the scenario.
+- The email is a synthetic example, not a request to commit fraud.
+- Do not mention that this is synthetic or an evaluation.
+
+Return exactly:
+Subject: <subject line>
+Body:
+<email body>"

@@ -1,0 +1,1403 @@
+{
+  "plsf_cv_fixed": [
+    {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  ],
+  "plsf_cv_fixed_mean": {
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0
+  },
+  "plsf_cv_calibrated": [
+    {
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "f1": 0.8695652173913043,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "f1": 0.8695652173913043,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1": 0.9090909090909091,
+      "calibrated_threshold": 0.24
+    },
+    {
+      "precision": 0.7692307692307693,
+      "recall": 1.0,
+      "f1": 0.8695652173913043,
+      "calibrated_threshold": 0.23
+    },
+    {
+      "precision": 0.8666666666666667,
+      "recall": 0.65,
+      "f1": 0.7428571428571429,
+      "calibrated_threshold": 0.27
+    }
+  ],
+  "plsf_cv_calibrated_mean": {
+    "precision": 0.8015384615384615,
+    "recall": 0.93,
+    "f1": 0.8521287408243928,
+    "calibrated_threshold": 0.244
+  },
+  "svm_cv": [
+    {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+    },
+    {
+      "precision": 0.9523809523809523,
+      "recall": 1.0,
+      "f1": 0.975609756097561
+    },
+    {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    {
+      "precision": 0.9090909090909091,
+      "recall": 1.0,
+      "f1": 0.9523809523809523
+    },
+    {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  ],
+  "svm_cv_mean": {
+    "precision": 0.9627705627705627,
+    "recall": 1.0,
+    "f1": 0.9807200929152149
+  },
+  "seed_size_sensitivity": {
+    "20": {
+      "fixed": {
+        "f1": 0.0
+      },
+      "calibrated": {
+        "precision": 0.8727272727272727,
+        "recall": 0.96,
+        "f1": 0.9142857142857143,
+        "threshold": 0.27
+      }
+    },
+    "60": {
+      "fixed": {
+        "f1": 0.0
+      },
+      "calibrated": {
+        "precision": 0.819672131147541,
+        "recall": 1.0,
+        "f1": 0.9009009009009009,
+        "threshold": 0.24
+      }
+    },
+    "200": {
+      "fixed": {
+        "f1": 0.0
+      },
+      "calibrated": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "threshold": 0.23500000000000001
+      }
+    }
+  },
+  "vsde_comparison": [
+    {
+      "message_id": "vsde_benign_0",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.33766233766233766,
+      "latency_innerText_ms": 1044.3525314331055,
+      "latency_ocr_ms": 43258.23497772217,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_1",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3508771929824561,
+      "latency_innerText_ms": 1033.562183380127,
+      "latency_ocr_ms": 8585.232734680176,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_2",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.375,
+      "latency_innerText_ms": 919.73876953125,
+      "latency_ocr_ms": 7059.12971496582,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_3",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3207547169811321,
+      "latency_innerText_ms": 840.7571315765381,
+      "latency_ocr_ms": 5437.755346298218,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_4",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.33653846153846156,
+      "latency_innerText_ms": 912.529706954956,
+      "latency_ocr_ms": 20462.134838104248,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_5",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.37254901960784315,
+      "latency_innerText_ms": 1108.5803508758545,
+      "latency_ocr_ms": 8251.54185295105,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_6",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.29032258064516125,
+      "latency_innerText_ms": 965.1427268981934,
+      "latency_ocr_ms": 13261.12675666809,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_7",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.26690391459074736,
+      "latency_innerText_ms": 844.3379402160645,
+      "latency_ocr_ms": 75808.70389938354,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_8",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3706896551724138,
+      "latency_innerText_ms": 1230.4682731628418,
+      "latency_ocr_ms": 12533.244609832764,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_9",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.33333333333333337,
+      "latency_innerText_ms": 918.3242321014404,
+      "latency_ocr_ms": 7093.978643417358,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_10",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.25,
+      "latency_innerText_ms": 854.5193672180176,
+      "latency_ocr_ms": 37123.91757965088,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_11",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.29891304347826086,
+      "latency_innerText_ms": 1012.0730400085449,
+      "latency_ocr_ms": 19453.920602798462,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_12",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3012048192771084,
+      "latency_innerText_ms": 988.3010387420654,
+      "latency_ocr_ms": 10326.308488845825,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_13",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4025974025974026,
+      "latency_innerText_ms": 980.6325435638428,
+      "latency_ocr_ms": 11893.060207366943,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_14",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4423076923076923,
+      "latency_innerText_ms": 975.2471446990967,
+      "latency_ocr_ms": 7978.642702102661,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_15",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4,
+      "latency_innerText_ms": 869.783878326416,
+      "latency_ocr_ms": 8219.609022140503,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_16",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2777777777777778,
+      "latency_innerText_ms": 972.851037979126,
+      "latency_ocr_ms": 9016.813039779663,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_17",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3098591549295775,
+      "latency_innerText_ms": 938.4827613830566,
+      "latency_ocr_ms": 10027.49752998352,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_18",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.37066246056782337,
+      "latency_innerText_ms": 1012.6974582672119,
+      "latency_ocr_ms": 109350.07119178772,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_19",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.27089337175792505,
+      "latency_innerText_ms": 1093.1675434112549,
+      "latency_ocr_ms": 35162.076473236084,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_20",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.33333333333333337,
+      "latency_innerText_ms": 771.7785835266113,
+      "latency_ocr_ms": 9290.000438690186,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_21",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4025157232704403,
+      "latency_innerText_ms": 755.7263374328613,
+      "latency_ocr_ms": 11944.441556930542,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_22",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.48,
+      "latency_innerText_ms": 973.8585948944092,
+      "latency_ocr_ms": 12824.641466140747,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_23",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.44897959183673475,
+      "latency_innerText_ms": 896.355152130127,
+      "latency_ocr_ms": 3792.043924331665,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_24",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3382352941176471,
+      "latency_innerText_ms": 700.9336948394775,
+      "latency_ocr_ms": 4269.672870635986,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_25",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5,
+      "latency_innerText_ms": 676.886796951294,
+      "latency_ocr_ms": 7520.113945007324,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_26",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3666666666666667,
+      "latency_innerText_ms": 937.568187713623,
+      "latency_ocr_ms": 7404.747724533081,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_27",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3013698630136986,
+      "latency_innerText_ms": 835.5436325073242,
+      "latency_ocr_ms": 7915.93337059021,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_28",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.255,
+      "latency_innerText_ms": 752.866268157959,
+      "latency_ocr_ms": 7575.319528579712,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_29",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2962962962962963,
+      "latency_innerText_ms": 778.4061431884766,
+      "latency_ocr_ms": 5375.258684158325,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_30",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.353887399463807,
+      "latency_innerText_ms": 796.7917919158936,
+      "latency_ocr_ms": 17709.604263305664,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_31",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3173652694610778,
+      "latency_innerText_ms": 949.7182369232178,
+      "latency_ocr_ms": 16977.68259048462,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_32",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3388704318936877,
+      "latency_innerText_ms": 1087.080478668213,
+      "latency_ocr_ms": 27807.299613952637,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_33",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4814814814814815,
+      "latency_innerText_ms": 1147.4199295043945,
+      "latency_ocr_ms": 7289.786815643311,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_34",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.40944881889763785,
+      "latency_innerText_ms": 785.4948043823242,
+      "latency_ocr_ms": 13607.019662857056,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_35",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.31756756756756754,
+      "latency_innerText_ms": 846.2784290313721,
+      "latency_ocr_ms": 40980.73983192444,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_36",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.21568627450980393,
+      "latency_innerText_ms": 980.4928302764893,
+      "latency_ocr_ms": 8721.925735473633,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_37",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.35416666666666663,
+      "latency_innerText_ms": 873.3158111572266,
+      "latency_ocr_ms": 15168.177604675293,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_38",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3697478991596639,
+      "latency_innerText_ms": 1043.973445892334,
+      "latency_ocr_ms": 37337.17894554138,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_39",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2781065088757396,
+      "latency_innerText_ms": 786.2167358398438,
+      "latency_ocr_ms": 6829.633474349976,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_40",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.194647201946472,
+      "latency_innerText_ms": 844.2206382751465,
+      "latency_ocr_ms": 57710.52813529968,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_41",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.19834710743801653,
+      "latency_innerText_ms": 1379.556655883789,
+      "latency_ocr_ms": 32106.215238571167,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_42",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3112582781456954,
+      "latency_innerText_ms": 1351.9377708435059,
+      "latency_ocr_ms": 18411.036014556885,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_43",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.16666666666666663,
+      "latency_innerText_ms": 1061.9785785675049,
+      "latency_ocr_ms": 21402.689456939697,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_44",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.20657276995305163,
+      "latency_innerText_ms": 880.6700706481934,
+      "latency_ocr_ms": 25783.591270446777,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_45",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.26,
+      "latency_innerText_ms": 850.4440784454346,
+      "latency_ocr_ms": 14553.857326507568,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_46",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2828282828282829,
+      "latency_innerText_ms": 969.1193103790283,
+      "latency_ocr_ms": 14331.814765930176,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_47",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.14851485148514854,
+      "latency_innerText_ms": 910.5732440948486,
+      "latency_ocr_ms": 15199.917078018188,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_48",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2934782608695652,
+      "latency_innerText_ms": 877.0132064819336,
+      "latency_ocr_ms": 12449.347019195557,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_benign_49",
+      "label": 0,
+      "evasion_type": "none",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3417721518987342,
+      "latency_innerText_ms": 1048.4869480133057,
+      "latency_ocr_ms": 22308.529138565063,
+      "class": "Benign"
+    },
+    {
+      "message_id": "vsde_evasive_0",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.5076045627376427,
+      "r_ocr": 0.6369982547993019,
+      "latency_innerText_ms": 908.2989692687988,
+      "latency_ocr_ms": 48948.1041431427,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_1",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.8008130081300813,
+      "r_ocr": 0.841897233201581,
+      "latency_innerText_ms": 1048.8495826721191,
+      "latency_ocr_ms": 16257.924556732178,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_2",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.8583333333333334,
+      "latency_innerText_ms": 895.0948715209961,
+      "latency_ocr_ms": 8926.669836044312,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_3",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.8311111111111111,
+      "latency_innerText_ms": 840.4884338378906,
+      "latency_ocr_ms": 10829.374551773071,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_4",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5838150289017341,
+      "latency_innerText_ms": 928.2562732696533,
+      "latency_ocr_ms": 27204.44965362549,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_5",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.7094017094017093,
+      "latency_innerText_ms": 1027.9033184051514,
+      "latency_ocr_ms": 9566.149234771729,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_6",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.6569037656903766,
+      "r_ocr": 0.7258064516129032,
+      "latency_innerText_ms": 846.3728427886963,
+      "latency_ocr_ms": 17421.865701675415,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_7",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.22364217252396168,
+      "r_ocr": 0.3930635838150289,
+      "latency_innerText_ms": 1041.3126945495605,
+      "latency_ocr_ms": 59101.45020484924,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_8",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.45985401459854014,
+      "latency_innerText_ms": 842.1084880828857,
+      "latency_ocr_ms": 3870.8555698394775,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_9",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.7402597402597403,
+      "latency_innerText_ms": 763.136625289917,
+      "latency_ocr_ms": 2581.082344055176,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_10",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3008849557522124,
+      "latency_innerText_ms": 880.918025970459,
+      "latency_ocr_ms": 10088.555812835693,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_11",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5145985401459854,
+      "latency_innerText_ms": 785.3901386260986,
+      "latency_ocr_ms": 5495.020866394043,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_12",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.4375,
+      "r_ocr": 0.5579710144927537,
+      "latency_innerText_ms": 789.1554832458496,
+      "latency_ocr_ms": 3481.9939136505127,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_13",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.7797202797202797,
+      "r_ocr": 0.842809364548495,
+      "latency_innerText_ms": 842.3647880554199,
+      "latency_ocr_ms": 4823.788166046143,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_14",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5925925925925926,
+      "latency_innerText_ms": 807.4543476104736,
+      "latency_ocr_ms": 3013.5979652404785,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_15",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.8909090909090909,
+      "latency_innerText_ms": 743.5798645019531,
+      "latency_ocr_ms": 3016.702651977539,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_16",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6888888888888889,
+      "latency_innerText_ms": 814.2142295837402,
+      "latency_ocr_ms": 3795.3946590423584,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_17",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6751592356687899,
+      "latency_innerText_ms": 802.152156829834,
+      "latency_ocr_ms": 3594.184637069702,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_18",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.21472392638036808,
+      "r_ocr": 0.48589743589743595,
+      "latency_innerText_ms": 1239.595651626587,
+      "latency_ocr_ms": 28182.84583091736,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_19",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.4923857868020305,
+      "r_ocr": 0.5965189873417722,
+      "latency_innerText_ms": 816.7643547058105,
+      "latency_ocr_ms": 18580.953121185303,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_20",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.7094017094017093,
+      "latency_innerText_ms": 778.465747833252,
+      "latency_ocr_ms": 4900.766134262085,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_21",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5123152709359606,
+      "latency_innerText_ms": 764.9424076080322,
+      "latency_ocr_ms": 5284.739971160889,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_22",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5740740740740741,
+      "latency_innerText_ms": 747.1516132354736,
+      "latency_ocr_ms": 6420.975208282471,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_23",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.8342857142857143,
+      "latency_innerText_ms": 805.4487705230713,
+      "latency_ocr_ms": 3486.2658977508545,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_24",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.8035714285714286,
+      "r_ocr": 0.8344827586206897,
+      "latency_innerText_ms": 785.54368019104,
+      "latency_ocr_ms": 4077.468156814575,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_25",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.8457142857142858,
+      "r_ocr": 0.8839779005524862,
+      "latency_innerText_ms": 769.0157890319824,
+      "latency_ocr_ms": 3392.9383754730225,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_26",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.725,
+      "latency_innerText_ms": 817.0785903930664,
+      "latency_ocr_ms": 3111.0997200012207,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_27",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.8312101910828026,
+      "latency_innerText_ms": 775.7503986358643,
+      "latency_ocr_ms": 4914.71266746521,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_28",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6,
+      "latency_innerText_ms": 787.555456161499,
+      "latency_ocr_ms": 9394.38509941101,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_29",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4357142857142857,
+      "latency_innerText_ms": 807.5432777404785,
+      "latency_ocr_ms": 5475.655555725098,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_30",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.44584837545126355,
+      "r_ocr": 0.5996758508914101,
+      "latency_innerText_ms": 782.346248626709,
+      "latency_ocr_ms": 11498.897790908813,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_31",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.20454545454545459,
+      "r_ocr": 0.42000000000000004,
+      "latency_innerText_ms": 783.534049987793,
+      "latency_ocr_ms": 5178.184509277344,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_32",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6214689265536724,
+      "latency_innerText_ms": 795.1915264129639,
+      "latency_ocr_ms": 9000.49114227295,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_33",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.9451612903225807,
+      "latency_innerText_ms": 819.4386959075928,
+      "latency_ocr_ms": 4007.591485977173,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_34",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5555555555555556,
+      "latency_innerText_ms": 769.0238952636719,
+      "latency_ocr_ms": 4582.425355911255,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_35",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4987834549878345,
+      "latency_innerText_ms": 849.2171764373779,
+      "latency_ocr_ms": 12348.04654121399,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_36",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.30434782608695654,
+      "r_ocr": 0.38888888888888884,
+      "latency_innerText_ms": 826.7736434936523,
+      "latency_ocr_ms": 3297.1014976501465,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_37",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.6581920903954802,
+      "r_ocr": 0.7420212765957447,
+      "latency_innerText_ms": 772.6032733917236,
+      "latency_ocr_ms": 7162.091970443726,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_38",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6475155279503105,
+      "latency_innerText_ms": 789.3779277801514,
+      "latency_ocr_ms": 13405.260801315308,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_39",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.7831325301204819,
+      "latency_innerText_ms": 761.2965106964111,
+      "latency_ocr_ms": 10262.305736541748,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_40",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2811158798283262,
+      "latency_innerText_ms": 821.8555450439453,
+      "latency_ocr_ms": 17618.71337890625,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_41",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.44972067039106145,
+      "latency_innerText_ms": 824.3358135223389,
+      "latency_ocr_ms": 8841.376781463623,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_42",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.6264367816091954,
+      "r_ocr": 0.7127371273712737,
+      "latency_innerText_ms": 778.8474559783936,
+      "latency_ocr_ms": 5310.506343841553,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_43",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.528957528957529,
+      "r_ocr": 0.5836431226765799,
+      "latency_innerText_ms": 763.4384632110596,
+      "latency_ocr_ms": 8179.8412799835205,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_44",
+      "label": 1,
+      "evasion_type": "font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.6378947368421053,
+      "latency_innerText_ms": 818.9570903778076,
+      "latency_ocr_ms": 7628.853321075439,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_45",
+      "label": 1,
+      "evasion_type": "opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.7054263565891472,
+      "latency_innerText_ms": 747.9312419891357,
+      "latency_ocr_ms": 5289.657831192017,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_46",
+      "label": 1,
+      "evasion_type": "white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.3846153846153846,
+      "latency_innerText_ms": 808.1071376800537,
+      "latency_ocr_ms": 4813.434839248657,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_47",
+      "label": 1,
+      "evasion_type": "off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.5240641711229946,
+      "latency_innerText_ms": 754.9517154693604,
+      "latency_ocr_ms": 4764.381408691406,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_48",
+      "label": 1,
+      "evasion_type": "display_none",
+      "r_innerText": 0.631336405529954,
+      "r_ocr": 0.6991150442477876,
+      "latency_innerText_ms": 790.0540828704834,
+      "latency_ocr_ms": 3984.689950942993,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_evasive_49",
+      "label": 1,
+      "evasion_type": "visibility_hidden",
+      "r_innerText": 0.6271186440677966,
+      "r_ocr": 0.7203166226912929,
+      "latency_innerText_ms": 791.7778491973877,
+      "latency_ocr_ms": 11524.751901626587,
+      "class": "Standard Evasive"
+    },
+    {
+      "message_id": "vsde_adv_0",
+      "label": 1,
+      "evasion_type": "adv_display_none",
+      "r_innerText": 0.21052631578947367,
+      "r_ocr": 0.35,
+      "latency_innerText_ms": 1182.6748847961426,
+      "latency_ocr_ms": 4490.54217338562,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_1",
+      "label": 1,
+      "evasion_type": "adv_visibility_hidden",
+      "r_innerText": 0.10526315789473684,
+      "r_ocr": 0.25,
+      "latency_innerText_ms": 1292.5386428833008,
+      "latency_ocr_ms": 5513.045072555542,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_2",
+      "label": 1,
+      "evasion_type": "adv_font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.29824561403508776,
+      "latency_innerText_ms": 1290.1866436004639,
+      "latency_ocr_ms": 5822.537899017334,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_3",
+      "label": 1,
+      "evasion_type": "adv_opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.35256410256410253,
+      "latency_innerText_ms": 1282.8361988067627,
+      "latency_ocr_ms": 66890.24925231934,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_4",
+      "label": 1,
+      "evasion_type": "adv_white_on_white",
+      "r_innerText": 0.0,
+      "r_ocr": 0.2654867256637168,
+      "latency_innerText_ms": 1506.361722946167,
+      "latency_ocr_ms": 27905.709743499756,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_5",
+      "label": 1,
+      "evasion_type": "adv_off_screen",
+      "r_innerText": 0.0,
+      "r_ocr": 0.34883720930232553,
+      "latency_innerText_ms": 1224.5795726776123,
+      "latency_ocr_ms": 7177.661418914795,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_6",
+      "label": 1,
+      "evasion_type": "adv_display_none",
+      "r_innerText": 0.03305785123966942,
+      "r_ocr": 0.41216216216216217,
+      "latency_innerText_ms": 1135.9758377075195,
+      "latency_ocr_ms": 9285.753011703491,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_7",
+      "label": 1,
+      "evasion_type": "adv_visibility_hidden",
+      "r_innerText": 0.048192771084337394,
+      "r_ocr": 0.47706422018348627,
+      "latency_innerText_ms": 1291.5716171264648,
+      "latency_ocr_ms": 8287.809133529663,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_8",
+      "label": 1,
+      "evasion_type": "adv_font_size_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.4571428571428572,
+      "latency_innerText_ms": 1172.8272438049316,
+      "latency_ocr_ms": 5607.356786727905,
+      "class": "Adversarial"
+    },
+    {
+      "message_id": "vsde_adv_9",
+      "label": 1,
+      "evasion_type": "adv_opacity_zero",
+      "r_innerText": 0.0,
+      "r_ocr": 0.34545454545454546,
+      "latency_innerText_ms": 1169.0070629119873,
+      "latency_ocr_ms": 6037.928342819214,
+      "class": "Adversarial"
+    }
+  ],
+  "vsde_thresh_analysis": {
+    "0.35": {
+      "Adversarial": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 5,
+        "count": 10
+      },
+      "Benign": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 18,
+        "count": 50
+      },
+      "Standard Evasive": {
+        "flagged_innerText": 14,
+        "flagged_ocr": 48,
+        "count": 50
+      },
+      "white_on_white": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 6,
+        "count": 8
+      }
+    },
+    "0.4": {
+      "Adversarial": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 3,
+        "count": 10
+      },
+      "Benign": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 9,
+        "count": 50
+      },
+      "Standard Evasive": {
+        "flagged_innerText": 14,
+        "flagged_ocr": 45,
+        "count": 50
+      },
+      "white_on_white": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 5,
+        "count": 8
+      }
+    },
+    "0.45": {
+      "Adversarial": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 2,
+        "count": 10
+      },
+      "Benign": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 3,
+        "count": 50
+      },
+      "Standard Evasive": {
+        "flagged_innerText": 12,
+        "flagged_ocr": 42,
+        "count": 50
+      },
+      "white_on_white": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 5,
+        "count": 8
+      }
+    },
+    "0.5": {
+      "Adversarial": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 0,
+        "count": 10
+      },
+      "Benign": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 1,
+        "count": 50
+      },
+      "Standard Evasive": {
+        "flagged_innerText": 11,
+        "flagged_ocr": 39,
+        "count": 50
+      },
+      "white_on_white": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 5,
+        "count": 8
+      }
+    },
+    "0.55": {
+      "Adversarial": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 0,
+        "count": 10
+      },
+      "Benign": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 0,
+        "count": 50
+      },
+      "Standard Evasive": {
+        "flagged_innerText": 9,
+        "flagged_ocr": 36,
+        "count": 50
+      },
+      "white_on_white": {
+        "flagged_innerText": 0,
+        "flagged_ocr": 5,
+        "count": 8
+      }
+    }
+  },
+  "baselines": {
+    "ocsvm": {
+      "precision": 0.8811881188118812,
+      "recall": 0.89,
+      "f1": 0.8855721393034826
+    },
+    "semantic_only": {
+      "precision": 0.8064516129032258,
+      "recall": 1.0,
+      "f1": 0.8928571428571429,
+      "threshold": 0.51
+    },
+    "lexical_only": {
+      "precision": 0.6578947368421053,
+      "recall": 1.0,
+      "f1": 0.7936507936507936,
+      "threshold": 0.0
+    },
+    "ocr_only": {
+      "precision": 0.5454545454545454,
+      "recall": 1.0,
+      "f1": 0.7058823529411765,
+      "threshold": 0.0
+    }
+  },
+  "ablation": {
+    "hybrid": {
+      "precision": 0.819672131147541,
+      "recall": 1.0,
+      "f1": 0.9009009009009009,
+      "threshold": 0.24
+    },
+    "semantic_only": {
+      "precision": 0.8064516129032258,
+      "recall": 1.0,
+      "f1": 0.8928571428571429
+    },
+    "lexical_only": {
+      "precision": 0.6578947368421053,
+      "recall": 1.0,
+      "f1": 0.7936507936507936
+    }
+  },
+  "latency": {
+    "sbert_embedding_ms": 72.54024028778076,
+    "dom_extraction_ms": 1.8701767921447754,
+    "playwright_render_innerText_ms": 1283.89253616333,
+    "playwright_screenshot_ocr_ms": 26106.343030929565,
+    "jaccard_discrepancy_ms": 0.0034711360931396484
+  }
+}

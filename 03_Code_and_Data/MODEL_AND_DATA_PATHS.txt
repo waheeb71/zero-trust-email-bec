@@ -1,0 +1,29 @@
+Model and corpus paths
+======================
+
+The code and the generated data are in this folder. The sentence-transformer
+model and the raw Enron/Nazario corpora are kept in the repository because the
+model is about 87 MB.
+
+Sentence-transformer model:
+  F:\enterprise_ngfw\modules\email_security\models\all-MiniLM-L6-v2
+
+Canonical PLSF implementation:
+  F:\enterprise_ngfw\modules\email_security\engine\scanners\psycho_linguistic_profiler.py
+
+PLSF settings (alpha, weights, threshold):
+  F:\enterprise_ngfw\modules\email_security\engine\core\settings.py
+
+Curated PLSF corpus:
+  F:\enterprise_ngfw\modules\email_security\data\emails_plsf.csv
+
+VSDE corpus:
+  F:\enterprise_ngfw\modules\email_security\data\emails_vsde.csv
+
+Main 152-sample metrics:
+  F:\enterprise_ngfw\modules\email_security\data\mcc_results.json
+  F:\enterprise_ngfw\modules\email_security\data\experiment_results.json
+
+If the repository is moved, set:
+  $env:NGFW_REPO="D:\path\to\enterprise_ngfw"
+before running run_evaluation.py.
